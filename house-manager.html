@@ -1,0 +1,49 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>House-Manager</title><link rel="stylesheet" href="style.css"></head><body><main><nav><a href="index.html">All projects</a></nav><h1>House-Manager</h1><p class="lead">A private workbench for a house renovation and its paperwork, kept in plain Markdown and CSV files.</p><h2>What started it</h2>
+<p>I was about to remodel a house and wanted it done right. I wondered whether I needed a project manager or an interior designer. After I saw the quote for hiring someone, I decided to pay Claude instead.</p>
+<h2>What you can use it for</h2>
+<ul>
+<li>See what needs you today, what is due and what is slipping.</li>
+<li>Track tasks, their dates and what each one is blocked by, as a list or a timeline.</li>
+<li>Keep an open question with its options until you decide, and record why.</li>
+<li>Follow the money: budget lines, quotes, signed orders, payments and what still has no price.</li>
+<li>Ask a question about your own documents and get an answer that cites them.</li>
+</ul>
+<h2>How it works</h2>
+<ol class="flow"><li><b>What goes in</b>Files, mail and notes</li><li class=mid><b>What it does</b>House-Manager suggests what each one is</li><li><b>What you get</b>Tasks, decisions, budget and answers</li></ol>
+
+<ul>
+<li>One house is one folder. The Markdown, CSV and original files in it are the record.</li>
+<li>Indexes and caches are built from those files and can be rebuilt.</li>
+<li>A new file gets a suggestion, such as a new task or where to file it, and you accept or dismiss it.</li>
+<li>Automatic accepting can be switched on. It lists what it did, and you can undo it.</li>
+<li>Every write goes through one path that checks for a newer change and keeps a backup.</li>
+<li>Vendors, contacts, equipment, rooms and ideas for each room sit beside the tasks.</li>
+<li>Rain forecasts come from the US National Weather Service. They show when the site covers need a check.</li>
+</ul>
+<h2>Screens</h2>
+<p>Shown with a made-up house, on a computer and on a phone. Every task, vendor and amount on them is invented.</p>
+<figure class="shot"><figcaption>Today: tasks that are due, questions waiting for an answer, and the next seven days.</figcaption><div class="pair"><a class="wide" href="pics/house-manager-1-1440.jpg"><img loading="lazy" src="pics/house-manager-1-1440.jpg" width="2880" height="1800" alt="Today: tasks that are due, questions waiting for an answer, and the next seven days. (computer view)"></a><a class="phone" href="pics/house-manager-1-390.jpg"><img loading="lazy" src="pics/house-manager-1-390.jpg" width="780" height="1688" alt="Today: tasks that are due, questions waiting for an answer, and the next seven days. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>Tasks, with priority, owner and due date.</figcaption><div class="pair"><a class="wide" href="pics/house-manager-2-1440.jpg"><img loading="lazy" src="pics/house-manager-2-1440.jpg" width="2880" height="1800" alt="Tasks, with priority, owner and due date. (computer view)"></a><a class="phone" href="pics/house-manager-2-390.jpg"><img loading="lazy" src="pics/house-manager-2-390.jpg" width="780" height="1688" alt="Tasks, with priority, owner and due date. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>An open question about a late window delivery, with two options and the form that records the decision.</figcaption><div class="pair"><a class="wide" href="pics/house-manager-3-1440.jpg"><img loading="lazy" src="pics/house-manager-3-1440.jpg" width="2880" height="1800" alt="An open question about a late window delivery, with two options and the form that records the decision. (computer view)"></a><a class="phone" href="pics/house-manager-3-390.jpg"><img loading="lazy" src="pics/house-manager-3-390.jpg" width="780" height="1688" alt="An open question about a late window delivery, with two options and the form that records the decision. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>Budget, with what is priced, committed, paid and still to pay.</figcaption><div class="pair"><a class="wide" href="pics/house-manager-4-1440.jpg"><img loading="lazy" src="pics/house-manager-4-1440.jpg" width="2880" height="1800" alt="Budget, with what is priced, committed, paid and still to pay. (computer view)"></a><a class="phone" href="pics/house-manager-4-390.jpg"><img loading="lazy" src="pics/house-manager-4-390.jpg" width="780" height="1688" alt="Budget, with what is priced, committed, paid and still to pay. (phone view)"></a></div></figure>
+
+<h2>What stays at home</h2>
+<ul>
+<li>The app and the house folder sit on a computer at home. You sign in to use it.</li>
+<li>A local model answers chat, summarises new files and powers search by meaning.</li>
+<li>A cloud model is off unless the house turns it on. Each call is logged with an outline of what was sent.</li>
+<li>Web research has its own switch. It sends only your typed question, search queries and public pages to the cloud model. Each query is checked against private words first.</li>
+<li>What goes out:<ul>
+<li>The house's map point goes to the weather service.</li>
+<li>A product link you paste is fetched from that site.</li>
+<li>Phone alerts go through Pushover.</li>
+<li>A morning summary can be sent by email.</li>
+</ul>
+</li>
+</ul>
+<h2>Status</h2>
+<p>Tasks, vendors, open questions, budget, search, chat and the brief work today. Next: taking in more kinds of mail and documents with less effort.</p>
+<p class="foot">Facts checked against the code on 24 Dec 2026, at version ba69295. Pictures at version b65befd.</p></main></body></html>

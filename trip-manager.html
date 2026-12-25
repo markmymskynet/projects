@@ -1,0 +1,47 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trip Manager</title><link rel="stylesheet" href="style.css"></head><body><main><nav><a href="index.html">All projects</a></nav><h1>Trip Manager</h1><p class="lead">A private trip planner that builds each day of a trip from the bookings you already have, and shows what is missing.</p><h2>What you can use it for</h2>
+<ul>
+<li>See every day of a trip on one page: where you sleep, how you get there, and what is booked.</li>
+<li>Catch gaps before you leave, such as a night with no hotel, a leg with no transport or a flight not yet confirmed.</li>
+<li>Paste a link or a confirmation email, and have it placed on the right day.</li>
+<li>Know when to leave for a flight, train or ferry, with one alert on the phone when it is time.</li>
+<li>Keep packing lists, perks from a hotel's welcome letter, tickets for the gate and ideas for free days in the same place.</li>
+</ul>
+<h2>How it works</h2>
+<ol class="flow"><li><b>What goes in</b>Confirmations, links and notes</li><li class=mid><b>What it does</b>Trip Manager matches them to days</li><li><b>What you get</b>The trip page, Today and phone alerts</li></ol>
+
+<ul>
+<li>Bookings arrive from pasted text, links, confirmation emails and folders of vouchers.</li>
+<li>A new booking waits as a proposal until you say yes.</li>
+<li>A changed time, date or cancellation on a booking you already accepted is merged straight away. It shows as "was, now", is raised once, and has an Undo.</li>
+<li>The Days page lays the trip out day by day and flags each gap.</li>
+<li>On the day, Today shows what is next, where it is, how to get there and which ticket opens the door.</li>
+<li>Most changes are logged in Activity with an Undo.</li>
+<li>Weather comes from Open-Meteo and the aurora forecast from NOAA. Sunrise and sunset are worked out in the app.</li>
+</ul>
+<h2>Screens</h2>
+<p>Shown with a made-up trip, on a computer and on a phone. Every place, ticket and booking on them is invented.</p>
+<figure class="shot"><figcaption>Days: a week laid out day by day, with one night with no hotel flagged and a suggested time to leave for the train.</figcaption><div class="pair"><a class="wide" href="pics/trip-1-1440.jpg"><img loading="lazy" src="pics/trip-1-1440.jpg" width="2880" height="1800" alt="Days: a week laid out day by day, with one night with no hotel flagged and a suggested time to leave for the train. (computer view)"></a><a class="phone" href="pics/trip-1-390.jpg"><img loading="lazy" src="pics/trip-1-390.jpg" width="780" height="1688" alt="Days: a week laid out day by day, with one night with no hotel flagged and a suggested time to leave for the train. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>Today: the next departure, its ticket ready to scan, and the rest of the day in order.</figcaption><div class="pair"><a class="wide" href="pics/trip-2-1440.jpg"><img loading="lazy" src="pics/trip-2-1440.jpg" width="2880" height="1800" alt="Today: the next departure, its ticket ready to scan, and the rest of the day in order. (computer view)"></a><a class="phone" href="pics/trip-2-390.jpg"><img loading="lazy" src="pics/trip-2-390.jpg" width="780" height="1688" alt="Today: the next departure, its ticket ready to scan, and the rest of the day in order. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>A pasted confirmation and the proposal made from it.</figcaption><div class="pair"><a class="wide" href="pics/trip-3-before-1440.jpg"><img loading="lazy" src="pics/trip-3-before-1440.jpg" width="2880" height="1800" alt="A pasted confirmation and the proposal made from it. (computer view)"></a><a class="phone" href="pics/trip-3-before-390.jpg"><img loading="lazy" src="pics/trip-3-before-390.jpg" width="780" height="1688" alt="A pasted confirmation and the proposal made from it. (phone view)"></a></div><div class="pair"><a class="wide" href="pics/trip-3-1440.jpg"><img loading="lazy" src="pics/trip-3-1440.jpg" width="2880" height="1800" alt="A pasted confirmation and the proposal made from it. (computer view)"></a><a class="phone" href="pics/trip-3-390.jpg"><img loading="lazy" src="pics/trip-3-390.jpg" width="780" height="1688" alt="A pasted confirmation and the proposal made from it. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>Packing, with bags and what is in each.</figcaption><div class="pair"><a class="wide" href="pics/trip-4-1440.jpg"><img loading="lazy" src="pics/trip-4-1440.jpg" width="2880" height="1800" alt="Packing, with bags and what is in each. (computer view)"></a><a class="phone" href="pics/trip-4-390.jpg"><img loading="lazy" src="pics/trip-4-390.jpg" width="780" height="1688" alt="Packing, with bags and what is in each. (phone view)"></a></div></figure>
+
+<h2>What stays at home</h2>
+<ul>
+<li>The app runs on a computer at home, reached privately from the phone. Nothing is hosted in the cloud.</li>
+<li>A local model reads pasted text, links, confirmation emails, vouchers, venue opening hours and spoken packing notes.</li>
+<li>Calendar entries go to the traveller's own calendar through the home calendar service.</li>
+<li>Trip documents and packing photos stay on the home server.</li>
+<li>Some lookups go out:<ul>
+<li>Place names, addresses and map points go to OpenRouteService and OpenStreetMap.</li>
+<li>A rounded point goes to Open-Meteo for the weather.</li>
+<li>Web searches go to DuckDuckGo, and phone alerts go through Pushover.</li>
+<li>Ask Claude, on a tap, sends the question shown and up to three city names.</li>
+</ul>
+</li>
+</ul>
+<h2>Status</h2>
+<p>In daily use. Next: a public demo trip.</p>
+<p class="foot">Facts checked against the running app on 20 Dec 2026, at version a59282b. Pictures at version 17ce844.</p></main></body></html>

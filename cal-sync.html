@@ -1,0 +1,44 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cal-Sync</title><link rel="stylesheet" href="style.css"></head><body><main><nav><a href="index.html">All projects</a></nav><h1>Cal-Sync</h1><p class="lead">A private home for your Google and iCloud calendars that finds the same event twice and lets you decide what to do about it.</p><h2>What started it</h2>
+<p>I use Littlebird, an assistant app that takes meeting notes, and it only worked with Google Calendar. My own calendar is in iCloud. I wanted to copy events from iCloud to Google in a very targeted way, so I started Cal-Sync.</p>
+<h2>What you can use it for</h2>
+<ul>
+<li>See Google and iCloud calendars together, by month, week, day or as a list.</li>
+<li>Find duplicate events, with the reasons each pair was flagged.</li>
+<li>Merge two copies field by field, or dismiss the pair so it stays dismissed.</li>
+<li>Copy events from one calendar to another, with chosen words hidden in the copy.</li>
+<li>Look back through old Apple calendar backups and search every year.</li>
+<li>Accept or dismiss suggested diary entries for places and trips.</li>
+</ul>
+<h2>How it works</h2>
+<ol class="flow"><li><b>What goes in</b>Google and iCloud calendars</li><li class=mid><b>What it does</b>Cal-Sync compares them</li><li><b>What you get</b>A calendar view, a list of likely duplicates and your decisions</li></ol>
+
+<ul>
+<li>You connect the accounts and choose which calendars to include.</li>
+<li>A scan reads a window of past and future events and stores them in a local database.</li>
+<li>Each nearby pair gets a score from plain signals, such as the same title, time or place.</li>
+<li>You mark a pair as a duplicate or not, or ignore it for good.</li>
+<li>A sync can run on a schedule you set. It scans, then copies new events between the calendars you paired.</li>
+<li>Cal-Sync writes to your calendars when you merge or move an event, and when a copy or sync runs.</li>
+<li>A merge deletes the second event, and it cannot be undone.</li>
+<li>Changes and deletions reach the copies only when you turn that on.</li>
+</ul>
+<h2>Screens</h2>
+<p>Shown with made-up calendars, on a computer and on a phone. Every name, event and place on them is invented.</p>
+<figure class="shot"><figcaption>Viewer: a month across several calendars on a computer, the list view on a phone.</figcaption><div class="pair"><a class="wide" href="pics/cal-sync-1-1440.jpg"><img loading="lazy" src="pics/cal-sync-1-1440.jpg" width="2880" height="1800" alt="Viewer: a month across several calendars on a computer, the list view on a phone. (computer view)"></a><a class="phone" href="pics/cal-sync-1-390.jpg"><img loading="lazy" src="pics/cal-sync-1-390.jpg" width="780" height="1688" alt="Viewer: a month across several calendars on a computer, the list view on a phone. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>Issues: a likely duplicate, the two copies compared field by field, with the reasons it was flagged.</figcaption><div class="pair"><a class="wide" href="pics/cal-sync-2-1440.jpg"><img loading="lazy" src="pics/cal-sync-2-1440.jpg" width="2880" height="1800" alt="Issues: a likely duplicate, the two copies compared field by field, with the reasons it was flagged. (computer view)"></a><a class="phone" href="pics/cal-sync-2-390.jpg"><img loading="lazy" src="pics/cal-sync-2-390.jpg" width="780" height="1688" alt="Issues: a likely duplicate, the two copies compared field by field, with the reasons it was flagged. (phone view)"></a></div></figure>
+
+<figure class="shot"><figcaption>History: events by year, from live calendars and old backups.</figcaption><div class="pair"><a class="wide" href="pics/cal-sync-3-1440.jpg"><img loading="lazy" src="pics/cal-sync-3-1440.jpg" width="2880" height="1966" alt="History: events by year, from live calendars and old backups. (computer view)"></a><a class="phone" href="pics/cal-sync-3-390.jpg"><img loading="lazy" src="pics/cal-sync-3-390.jpg" width="780" height="1688" alt="History: events by year, from live calendars and old backups. (phone view)"></a></div></figure>
+
+<h2>What stays at home</h2>
+<ul>
+<li>The app and its database run on a computer at home. You sign in to use it.</li>
+<li>No AI model is involved. Scoring is a fixed set of rules.</li>
+<li>Calendar data travels between that computer and Google and Apple.</li>
+<li>A copy can put an iCloud event into a Google calendar, or a Google event into an iCloud one.</li>
+<li>Other apps at home can add events through Cal-Sync, within a daily limit.</li>
+<li>The database can be backed up each night, and calendars exported as standard calendar files.</li>
+</ul>
+<h2>Status</h2>
+<p>Viewer, duplicate review, merge, move, copy between calendars and history search work today. Next: better handling of repeating events that the two services record differently.</p>
+<p class="foot">Facts checked against the code on 24 Dec 2026, at version 1392339.</p></main></body></html>
